@@ -285,19 +285,10 @@ The app supports both Light and Dark modes:
 - Change PORT in backend .env
 - Change port in frontend package.json scripts
 
-## 📄 License
-
-This project is open source and available under the MIT License.
 
 ## 🤝 Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
-## 📞 Support
 
-For support, email your-email@example.com or open an issue on GitHub.
-
----
-
-**Made with ❤️ by the Development Team**
 
